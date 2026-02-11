@@ -1,0 +1,2 @@
+- [x] Add getStockAttribute accessor in ProductsModel.php to return max(0, stock)
+- [x] Change price display in dashboard.blade.php from € to XAF
