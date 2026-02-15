@@ -20,8 +20,8 @@
             </div>
         </div>
 
-        <h1 class="text-3xl font-semibold text-gray-800 mb-2">Point of Sale</h1>
-        <p class="text-gray-600 mb-8">Professional POS System</p>
+        <h1 class="text-3xl font-semibold text-gray-800 mb-2">Point de vente</h1>
+        <p class="text-gray-600 mb-8">Gestion de caisse</p>
 
         <div class="bg-white rounded-2xl shadow-xl p-10 mb-6">
             <form method="POST" action="{{ route('login') }}" class="space-y-6">
@@ -62,7 +62,7 @@
                             id="password"
                             name="password"
                             placeholder="••••••••"
-                            required
+                            requiredè
                             class="w-full pl-12 pr-4 py-3.5 border-2 border-gray-200 rounded-xl text-gray-800 focus:outline-none focus:border-teal-500 focus:ring-4 focus:ring-teal-100 transition-all"
                         >
                     </div>

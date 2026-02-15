@@ -12,7 +12,7 @@
                     </svg>
                 </div>
                 <div>
-                    <h1 class="text-xl font-bold text-gray-800">Ges_Caisse</h1>
+                    <h1 class="text-xl font-bold text-gray-800">Gestion de Caisse</h1>
                     <p class="text-sm text-gray-500">Point de vente</p>
                 </div>
             </div>

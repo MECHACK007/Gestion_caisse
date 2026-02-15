@@ -204,7 +204,7 @@
 
         <!-- Title -->
         <h1 class="text-6xl font-extrabold text-white mb-4 fade-in-up" style="text-shadow: 2px 2px 4px rgba(0,0,0,0.3);">
-            Bienvenue sur <span class="text-white">Ges_caisse</span>
+            Bienvenue sur <span class="text-white">Gestion de caisse</span>
         </h1>
 
         <!-- Subtitle -->
@@ -275,7 +275,7 @@
             document.body.style.opacity = '0';
 
             setTimeout(function() {
-                
+
                window.location.href = "/login";
             }, 500);
         }, 3000);
